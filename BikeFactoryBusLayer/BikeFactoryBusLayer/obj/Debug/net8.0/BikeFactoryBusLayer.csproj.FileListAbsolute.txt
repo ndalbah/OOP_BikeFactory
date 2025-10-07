@@ -1,0 +1,11 @@
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\bin\Debug\net8.0\BikeFactoryBusLayer.deps.json
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\bin\Debug\net8.0\BikeFactoryBusLayer.dll
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\bin\Debug\net8.0\BikeFactoryBusLayer.pdb
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\BikeFactoryBusLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\BikeFactoryBusLayer.AssemblyInfoInputs.cache
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\BikeFactoryBusLayer.AssemblyInfo.cs
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\BikeFactoryBusLayer.csproj.CoreCompileInputs.cache
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\BikeFactoryBusLayer.dll
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\refint\BikeFactoryBusLayer.dll
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\BikeFactoryBusLayer.pdb
+C:\Users\NRD\Documents\BikeFactoryBusLayer\BikeFactoryBusLayer\obj\Debug\net8.0\ref\BikeFactoryBusLayer.dll

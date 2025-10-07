@@ -1,0 +1,15 @@
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\bin\Debug\net8.0\BikeFactoryDataLayer.deps.json
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\bin\Debug\net8.0\BikeFactoryDataLayer.dll
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\bin\Debug\net8.0\BikeFactoryDataLayer.pdb
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\bin\Debug\net8.0\BikeFactoryBusLayer.dll
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\bin\Debug\net8.0\BikeFactoryBusLayer.pdb
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.csproj.AssemblyReference.cache
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.AssemblyInfoInputs.cache
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.AssemblyInfo.cs
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.csproj.CoreCompileInputs.cache
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFact.EE8222C7.Up2Date
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.dll
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\refint\BikeFactoryDataLayer.dll
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\BikeFactoryDataLayer.pdb
+C:\Users\NRD\Documents\BikeFactoryDataLayer\BikeFactoryDataLayer\obj\Debug\net8.0\ref\BikeFactoryDataLayer.dll

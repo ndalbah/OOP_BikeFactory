@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Comment CommentText="    &lt;&lt;IS&gt;&gt;">
+    <Position X="5.273" Y="6.939" Height="0.312" Width="0.953" />
+  </Comment>
+  <Class Name="BikeFactoryBusLayer.Bike">
+    <Position X="5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AggBAEAAAQAAAAAECAgAAAABAEABAQCACUgAgAJIAAE=</HashCode>
+      <FileName>Bike.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="type" />
+      <Field Name="color" />
+      <Field Name="madeDate" />
+    </ShowAsAssociation>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="BikeFactoryBusLayer.DataCollection">
+    <Position X="10.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAMCAAAAAAAACABAAAAAAAAIAACACAAIBgAAA=</HashCode>
+      <FileName>DataCollection.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BikeFactoryBusLayer.ElectricBike">
+    <Position X="2.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAIE=</HashCode>
+      <FileName>ElectricBike.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BikeFactoryBusLayer.MountainBike">
+    <Position X="7.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAAAAAAAAAAARACAAEAAgAAAAAAABAE=</HashCode>
+      <FileName>MountainBike.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="suspension" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="BikeFactoryBusLayer.RoadBike">
+    <Position X="5" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAAAAAAgAAAAIEAAAAAAAABAAAAAQAE=</HashCode>
+      <FileName>RoadBike.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="BikeFactoryBusLayer.Date">
+    <Position X="0.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAkAAAAJAAAAAAAAAAAAAAAAAQAAAAEAQAAAAAAAAA=</HashCode>
+      <FileName>Date.cs</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Interface Name="BikeFactoryBusLayer.IMovable">
+    <Position X="6.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>IMovable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="BikeFactoryBusLayer.IPrintable">
+    <Position X="8.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IPrintable.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="BikeFactoryBusLayer.EnumBikeType">
+    <Position X="0.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEAAAAAggAAAAAAAAAAAAAAAAgAAAAAAAAAA=</HashCode>
+      <FileName>Bike.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="BikeFactoryBusLayer.EnumColor">
+    <Position X="0.75" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAgAgAAAAAAAAAAAAAABAAAAAAAAAAAA=</HashCode>
+      <FileName>EnumColor.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="BikeFactoryBusLayer.EnumSuspension">
+    <Position X="10.5" Y="8.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAEAAAAAAAAAAgAAAAAAAAAAgAAAAAAAAAAAAAABA=</HashCode>
+      <FileName>MountainBike.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
